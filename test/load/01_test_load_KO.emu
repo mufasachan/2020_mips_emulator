@@ -1,0 +1,6 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande load"
+#-------
+
+load ca ne doit pas marcher car ce fichier n'existe pas

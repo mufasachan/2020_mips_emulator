@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=PASS
+#TEST_COMMENT="Teste fonctionnement commande Set"
+#-------
+
+set reg $t1 -15
+disp reg $t1

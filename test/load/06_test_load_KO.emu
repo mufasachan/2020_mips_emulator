@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande load - le dernier segment va empieter sur [stack]"
+#-------
+
+disp mem map
+load boucle.o 0x0f7fd000

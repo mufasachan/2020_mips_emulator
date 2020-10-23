@@ -1,0 +1,14 @@
+disp reg $0
+disp mem map
+debug
+disp reg $2
+resume
+debug
+resume
+debug
+resume
+disp reg $0
+debug
+exit
+ca ne va rien faire du tout
+nothing

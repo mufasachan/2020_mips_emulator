@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande disasm"
+#-------
+
+load boucle.o 0x3000
+disasm 0x3000+4 ca ne doit pas marcher car y a ce truc derriere

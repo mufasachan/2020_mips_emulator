@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande Set : le registre zero doit toujours etre à 0"
+#-------
+
+set reg $0 1
+disp reg $0

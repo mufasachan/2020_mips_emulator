@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande Set"
+#-------
+
+set mem 0x5004 byte 0xa
+disp mem 0x5000:0x5004

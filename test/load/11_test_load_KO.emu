@@ -1,0 +1,13 @@
+#-------
+#TEST_RETURN_CODE=PASS
+#TEST_COMMENT="Teste fonctionnement commande load"
+#-------
+
+disp mem map
+load boucle.o 0x1000
+disp mem map
+disp mem 0x1000:0x1018
+load pile.o 0x5000
+disp mem map
+disp mem 0x5000:0x5060
+exit

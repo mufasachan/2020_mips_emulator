@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande disasm - plage de disasm trop grande"
+#-------
+
+load pile.o 0x5000
+disasm 0x5000:0x5061

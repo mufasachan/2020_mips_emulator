@@ -1,0 +1,6 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande Disp, pour des adresses inférieure à celle du premier segment"
+#-------
+
+disp mem 0x20:0x25

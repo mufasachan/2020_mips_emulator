@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande Set : pas le droit en ecriture dans ce segment"
+#-------
+
+set mem 0x0ffff000 word 0xf
+disp mem 0x0ffff000:0x0ffff004

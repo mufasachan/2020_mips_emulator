@@ -1,0 +1,8 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande assert"
+#------
+
+set reg $5 1
+assert word 1 $5 salut ca ne doit pas marcher
+disp reg $5

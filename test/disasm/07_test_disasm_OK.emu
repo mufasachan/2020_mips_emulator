@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande disasm - plage de disasm trop grande"
+#-------
+
+load boucle.o 0x3000
+disasm 0x3000:0x3015

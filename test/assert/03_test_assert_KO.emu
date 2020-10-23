@@ -1,0 +1,8 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande assert"
+#------
+
+set reg $5 9
+assert byte 1 $5
+disp reg $5

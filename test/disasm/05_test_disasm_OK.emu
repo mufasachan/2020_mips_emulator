@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=PASS
+#TEST_COMMENT="Teste fonctionnement commande disasm"
+#-------
+
+load boucle.o 0x3000
+disasm 0x3000+24

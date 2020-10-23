@@ -1,0 +1,6 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande load"
+#-------
+
+load boucle.o 0x3000:0x4000

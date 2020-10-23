@@ -1,0 +1,7 @@
+#-------
+#TEST_RETURN_CODE=FAIL
+#TEST_COMMENT="Teste fonctionnement commande disasm - adresse en dessous de .text"
+#-------
+
+load boucle.o 0x3000
+disasm 0x2f00+24
